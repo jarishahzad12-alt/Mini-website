@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2933;
+  margin: 0;
+  padding: 24px;
+}
+
+header {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  padding: 16px 24px;
+  border-radius: 6px;
+}
+
+nav a {
+  color: #93c5fd;
+  margin-right: 16px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  margin-top: 24px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+h2 {
+  color: #1e3a5f;
+}
